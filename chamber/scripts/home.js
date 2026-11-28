@@ -30,7 +30,6 @@ const lon = 3.3792;
 const weatherUrl = ['https://', 'api.openweathermap.org', '/data/2.5/weather?lat=', lat, '&lon=', lon, '&units=metric&appid=', apiKey].join('');
 const forecastUrl = ['https://', 'api.openweathermap.org', '/data/2.5/forecast?lat=', lat, '&lon=', lon, '&units=metric&appid=', apiKey].join('');
 
-
 function getWeatherSvg(iconCode) {
     // Crisp amber sun + slate cloud SVG that works offline and never breaks
     if (iconCode && iconCode.startsWith('01')) {
@@ -62,7 +61,6 @@ function renderWeather(temp, desc, iconCode, humidity, forecastItems) {
         ).join('');
     }
 }
-
 
 async function loadLagosWeather() {
     try {

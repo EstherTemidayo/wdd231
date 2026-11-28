@@ -65,55 +65,59 @@
         <section class="directory-header">
             <span class="eyebrow">Chamber Membership</span>
             <h1>Join Eko Trade Hub</h1>
-            <p class="hero-subtitle">Fill in your business details below to become a member and connect with local
-                manufacturers, wholesalers, and service providers in Lagos.</p>
+            <p class="hero-subtitle">Fill out the form below to register your business with Eko Trade Hub and connect
+                with manufacturers, wholesalers, and service providers across Lagos.</p>
         </section>
 
         <div class="join-layout">
+            <!-- LEFT COLUMN: MEMBERSHIP APPLICATION FORM -->
             <section class="bento-card join-form-card" aria-labelledby="form-heading">
-                <h2 id="form-heading">Membership Application</h2>
+                <h2 id="form-heading">Membership Application Form</h2>
                 <p class="form-note">Fields marked with * are required.</p>
 
                 <form method="get" action="thankyou.html" class="join-form">
                     <label>
                         First Name *
-                        <input type="text" name="firstName" title="Your First Name" autocomplete="given-name" required>
+                        <input type="text" name="firstName" title="Applicant's First Name" autocomplete="given-name"
+                            required>
                     </label>
 
                     <label>
                         Last Name *
-                        <input type="text" name="lastName" title="Your Last Name" autocomplete="family-name" required>
+                        <input type="text" name="lastName" title="Applicant's Last Name" autocomplete="family-name"
+                            required>
                     </label>
 
                     <label>
-                        Role / Title in Organization
-                        <input type="text" name="orgTitle" title="Enter at least 7 letters, spaces, or hyphens"
+                        Organizational Title
+                        <input type="text" name="orgTitle"
+                            title="Organizational Title (at least 7 letters, spaces, or hyphens)"
                             autocomplete="organization-title" pattern="[A-Za-z\s\-]{7,}"
-                            placeholder="e.g., Operations Manager">
+                            placeholder="e.g., Managing Director">
                     </label>
 
                     <label>
                         Email Address *
-                        <input type="email" name="email" title="Your Email Address" autocomplete="email"
-                            placeholder="adewale@isoloplastics.com" required>
+                        <input type="email" name="email" title="Applicant's Email Address" autocomplete="email"
+                            placeholder="chinedu@lagostraders.ng" required>
                     </label>
 
                     <label>
-                        Mobile Phone *
-                        <input type="tel" name="phone" title="Your Mobile Phone Number" autocomplete="tel"
-                            placeholder="0803 123 4567" required>
+                        Mobile Phone Number *
+                        <input type="tel" name="phone" title="Mobile Telephone Number" autocomplete="tel"
+                            placeholder="+234 800 000 0000" required>
                     </label>
 
                     <label>
-                        Business or Organization Name *
-                        <input type="text" name="organization" title="Your Business or Organization Name"
+                        Business / Organization Name *
+                        <input type="text" name="organization" title="Business or Organization Name"
                             autocomplete="organization" required>
                     </label>
 
                     <label>
                         Membership Level *
-                        <select name="membershipLevel" title="Choose a Membership Level" required>
-                            <option value="" disabled selected>Choose a membership level...</option>
+                        <select name="membershipLevel" title="Select Membership Level" required>
+                            <option value="" disabled selected>Select a membership tier...</option>
                             <option value="np">NP Membership (Non-Profit - Free)</option>
                             <option value="bronze">Bronze Membership</option>
                             <option value="silver">Silver Membership</option>
@@ -122,101 +126,102 @@
                     </label>
 
                     <label>
-                        About Your Business
-                        <textarea name="description" title="Describe what your business does" rows="4"
-                            placeholder="Tell us what your business makes, sells, or offers in Lagos..."></textarea>
+                        Business / Organization Description
+                        <textarea name="description" title="Describe your business or organization" rows="4"
+                            placeholder="Tell us about your products, services, or operations in Lagos..."></textarea>
                     </label>
 
                     <input type="hidden" name="timestamp" id="timestamp">
 
-                    <input type="submit" value="Send Application" class="cta-main form-submit-btn">
+                    <input type="submit" value="Submit Membership Application" class="cta-main form-submit-btn">
                 </form>
             </section>
-
+            <!-- RIGHT COLUMN: 4 MEMBERSHIP TIER CARDS -->
             <section class="membership-tiers" aria-labelledby="tiers-heading">
                 <h2 id="tiers-heading">Membership Levels</h2>
 
                 <article class="tier-card tier-np">
                     <span class="member-badge badge-member">Non-Profit &bull; Free</span>
                     <h3>NP Membership</h3>
-                    <p>For registered NGOs, trade unions, and community groups operating in Lagos.</p>
-                    <button type="button" class="tier-link" data-modal="modal-np">See Benefits ↗</button>
+                    <p>For registered non-profits, trade associations, and community groups in Lagos.</p>
+                    <button type="button" class="tier-link" data-modal="modal-np">View Benefits ↗</button>
                 </article>
 
                 <article class="tier-card tier-bronze">
                     <span class="member-badge badge-member">₦50,000 / year</span>
                     <h3>Bronze Membership</h3>
-                    <p>Directory listing and access to quarterly Lagos small-business meetups.</p>
-                    <button type="button" class="tier-link" data-modal="modal-bronze">See Benefits ↗</button>
+                    <p>Standard directory listing and access to quarterly Lagos SME networking meetups.</p>
+                    <button type="button" class="tier-link" data-modal="modal-bronze">View Benefits ↗</button>
                 </article>
 
                 <article class="tier-card tier-silver">
                     <span class="member-badge badge-silver">₦120,000 / year</span>
                     <h3>Silver Membership</h3>
-                    <p>Home page spotlight rotation, summit passes, and 25% off training workshops.</p>
-                    <button type="button" class="tier-link" data-modal="modal-silver">See Benefits ↗</button>
+                    <p>Homepage spotlight eligibility, summit passes, and discounts on Chamber training and stalls.</p>
+                    <button type="button" class="tier-link" data-modal="modal-silver">View Benefits ↗</button>
                 </article>
 
                 <article class="tier-card tier-gold">
                     <span class="member-badge badge-gold">₦250,000 / year</span>
                     <h3>Gold Membership</h3>
-                    <p>Top home page placement, trade fair booth access, and 50% off all Chamber events.</p>
-                    <button type="button" class="tier-link" data-modal="modal-gold">See Benefits ↗</button>
+                    <p>Premier visibility, VIP summit access, and maximum discounts across all Eko Trade Hub events.</p>
+                    <button type="button" class="tier-link" data-modal="modal-gold">View Benefits ↗</button>
                 </article>
             </section>
         </div>
 
+        <!-- MEMBERSHIP BENEFIT MODALS -->
         <dialog id="modal-np" class="tier-modal">
             <div class="modal-header">
                 <h3>NP Membership Benefits</h3>
-                <button type="button" class="close-modal" aria-label="Close">✕</button>
+                <button type="button" class="close-modal" aria-label="Close modal">✕</button>
             </div>
-            <p class="modal-fee"><strong>Fee:</strong> Free for registered non-profits</p>
+            <p class="modal-fee"><strong>Annual Fee:</strong> Free (Registered Non-Profits)</p>
             <ul>
-                <li>Listing in the Eko Trade Hub directory</li>
-                <li>Invites to Lagos community and trade forums</li>
-                <li>Monthly Chamber newsletter and market updates</li>
+                <li>Basic listing in the Eko Trade Hub Community Directory</li>
+                <li>Invitations to public Lagos economic and policy forums</li>
+                <li>Access to monthly Chamber newsletters and market reports</li>
             </ul>
         </dialog>
 
         <dialog id="modal-bronze" class="tier-modal">
             <div class="modal-header">
                 <h3>Bronze Membership Benefits</h3>
-                <button type="button" class="close-modal" aria-label="Close">✕</button>
+                <button type="button" class="close-modal" aria-label="Close modal">✕</button>
             </div>
-            <p class="modal-fee"><strong>Fee:</strong> ₦50,000 / year</p>
+            <p class="modal-fee"><strong>Annual Fee:</strong> ₦50,000 / year</p>
             <ul>
-                <li>Full business listing with logo and website link</li>
-                <li>2 tickets to quarterly Lagos SME networking meetups</li>
-                <li>10% off export and customs training workshops</li>
+                <li>Standard business directory listing with contact links</li>
+                <li>Access to quarterly Lagos SME networking meetups</li>
+                <li>10% discount on Chamber workshops and trade fair stalls</li>
             </ul>
         </dialog>
 
         <dialog id="modal-silver" class="tier-modal">
             <div class="modal-header">
                 <h3>Silver Membership Benefits</h3>
-                <button type="button" class="close-modal" aria-label="Close">✕</button>
+                <button type="button" class="close-modal" aria-label="Close modal">✕</button>
             </div>
-            <p class="modal-fee"><strong>Fee:</strong> ₦120,000 / year</p>
+            <p class="modal-fee"><strong>Annual Fee:</strong> ₦120,000 / year</p>
             <ul>
                 <li>All Bronze benefits plus a Silver Member badge</li>
-                <li>Rotation in the Home page Member Spotlights</li>
-                <li>4 passes to the Isolo &amp; Ikeja Manufacturing Summit</li>
-                <li>25% off Chamber workshops and trade fair stalls</li>
+                <li>Eligibility for rotating Homepage Member Spotlight placement</li>
+                <li>4 passes to the Isolo and Ikeja Manufacturing Summit</li>
+                <li>25% discount on Chamber training and trade fair stalls</li>
             </ul>
         </dialog>
 
         <dialog id="modal-gold" class="tier-modal">
             <div class="modal-header">
                 <h3>Gold Membership Benefits</h3>
-                <button type="button" class="close-modal" aria-label="Close">✕</button>
+                <button type="button" class="close-modal" aria-label="Close modal">✕</button>
             </div>
-            <p class="modal-fee"><strong>Fee:</strong> ₦250,000 / year</p>
+            <p class="modal-fee"><strong>Annual Fee:</strong> ₦250,000 / year</p>
             <ul>
                 <li>All Silver benefits plus a featured Gold Member badge</li>
-                <li>Priority Home page spotlight placement</li>
-                <li>8 passes to all Lagos trade summits</li>
-                <li>50% off workshops, sponsorships, and trade fair stalls</li>
+                <li>Priority Homepage Member Spotlight placement</li>
+                <li>VIP access and 8 passes to all Lagos trade summits</li>
+                <li>50% discount on Chamber training, sponsorships, and trade fair stalls</li>
             </ul>
         </dialog>
     </main>

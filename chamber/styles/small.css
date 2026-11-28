@@ -124,9 +124,9 @@ main,
     color: var(--white);
 }
 
-main {
+/*main {
     padding: 2.25rem 1.25rem 3.5rem;
-}
+}*/
 
 .eyebrow {
     display: inline-block;

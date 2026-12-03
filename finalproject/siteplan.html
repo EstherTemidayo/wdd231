@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Plan | AfroDrip</title>
+    <meta name="description"
+        content="Website project site plan for AfroDrip, a Nigerian fashion and artisan marketplace built by Esther Olukayode for WDD 231.">
+    <meta name="author" content="Esther Olukayode">
+
+    <!-- OPEN GRAPH META TAGS -->
+    <meta property="og:title" content="Site Plan | AfroDrip">
+    <meta property="og:description"
+        content="Website project site plan for AfroDrip, a Nigerian fashion and artisan marketplace built by Esther Olukayode for WDD 231.">
+    <meta property="og:image" content="https://esthertemidayo.github.io/wdd231/images/temi.webp">
+    <meta property="og:url" content="https://esthertemidayo.github.io/wdd231/">
+
+    <!-- GOOGLE FONTS: Poppins & Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+
+<body>
+    <header>
+        <div class="plan-container">
+            <span class="badge">WDD 231 Individual Project Plan</span>
+            <h1>AfroDrip &mdash; Website Site Plan</h1>
+            <p class="subtitle">Designed &amp; Planned by Esther Olukayode &bull; Lagos, Nigeria</p>
+        </div>
+    </header>
+
+    <main class="plan-container">
+        <section class="plan-card">
+            <h2>1. Site Name</h2>
+            <p><strong>Site Name:</strong> AfroDrip</p>
+            <p><strong>Optional Domain:</strong> <em>afrodrip.ng</em></p>
+            <p><strong>Reason for Selection:</strong> I chose the name <strong>AfroDrip</strong> because it pairs modern
+                Nigerian street and event fashion culture ("drip") with proudly Nigerian craftsmanship ("Afro"). It is
+                short, memorable, and easy for shoppers and independent fashion makers to remember.</p>
+        </section>
+
+        <section class="plan-card">
+            <h2>2. Site Purpose</h2>
+            <p>AfroDrip is a Jumia-style online fashion directory and marketplace that brings independent Nigerian
+                clothing designers, bespoke tailors, shoemakers, fabric dealers, beadwork artisans, and bag makers
+                together in one organized storefront.</p>
+            <p>Instead of buyers searching through scattered Instagram or TikTok DMs, visitors can filter makers by
+                fashion department (<strong>Clothes &amp; Native Wear</strong>, <strong>Shoes &amp; Footwear</strong>,
+                <strong>Bags &amp; Purses</strong>, <strong>Beadwork &amp; Jewelry</strong>, <strong>Fabrics &amp;
+                    Aso-Oke</strong>, and <strong>Statement Pieces &amp; Headgear</strong>), bookmark favorite vendors
+                with <code>localStorage</code>, view Naira pricing and workshop locations in accessible modals, and
+                apply to list their own brand on the site.
+            </p>
+        </section>
+
+        <section class="plan-card">
+            <h2>3. Visitor Scenarios</h2>
+            <ul class="scenario-list">
+                <li>
+                    <strong>Scenario 1 &mdash; Event &amp; Owambe Shopper</strong>
+                    "I have a wedding in Lagos next month&mdash;which verified makers on AfroDrip sell ready-made native
+                    wear, coral beadwork, and matching clutch purses, and where are their workshops located?"
+                </li>
+                <li>
+                    <strong>Scenario 2 &mdash; Everyday Style Buyer</strong>
+                    "Where can I compare prices for handcrafted Nigerian leather shoes, bags, and statement fashion
+                    accessories in one place and save my favorite brands to check later?"
+                </li>
+                <li>
+                    <strong>Scenario 3 &mdash; Independent Designer / Artisan</strong>
+                    "I make handcrafted beaded bags and leather purses in Yaba&mdash;how do I apply to get my brand
+                    listed on AfroDrip?"
+                </li>
+            </ul>
+        </section>
+
+        <section class="plan-card">
+            <h2>4. Color Scheme</h2>
+            <p>Inspired by contemporary African luxury fashion houses and editorial lookbooks, AfroDrip uses a
+                restrained monochrome palette of Jet Noir, Warm Limestone, Soft Alabaster, and Muted Espresso Bronze.
+                Keeping the interface neutral lets colorful Ankara prints, beadwork, and leather goods stand out
+                without visual clutter, while exceeding WCAG AA contrast ratios.</p>
+
+            <div class="swatch-grid">
+                <div class="swatch">
+                    <div class="swatch-color swatch-limestone"></div>
+                    <h3>Warm Limestone (#EFECE6)</h3>
+                    <p>Primary page background canvas and section dividers</p>
+                </div>
+                <div class="swatch">
+                    <div class="swatch-color swatch-alabaster"></div>
+                    <h3>Soft Alabaster (#FAF9F6)</h3>
+                    <p>Product cards, modal surfaces, and form containers</p>
+                </div>
+                <div class="swatch">
+                    <div class="swatch-color swatch-noir"></div>
+                    <h3>Jet Noir (#121212)</h3>
+                    <p>Header, footer, primary CTA buttons, headings, and body ink</p>
+                </div>
+                <div class="swatch">
+                    <div class="swatch-color swatch-bronze"></div>
+                    <h3>Espresso Bronze (#6B533B)</h3>
+                    <p>Verified maker tags, department labels, and subtle accents</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-card">
+            <h2>5. Typography</h2>
+            <p>Two Google Fonts are used across the site for bold, clean hierarchy and crisp mobile readability:</p>
+
+            <div class="typo-grid">
+                <div class="typo-sample">
+                    <span class="typo-label">Headings &amp; Brand Display</span>
+                    <p class="font-display">Poppins (600, 700, 800)</p>
+                    <p>Applied to the AfroDrip wordmark, page titles (<code>h1</code>), section headings
+                        (<code>h2</code>, <code>h3</code>), and tight display titles
+                        (<code>letter-spacing: -0.02em</code>).</p>
+                </div>
+                <div class="typo-sample">
+                    <span class="typo-label">Body Copy, Prices &amp; Controls</span>
+                    <p class="font-body">Roboto (400, 500, 700)</p>
+                    <p>Applied to navigation links, department filter pills, product descriptions, Naira
+                        (<code>&#8358;</code>) price tags, modal details, and form inputs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-card">
+            <h2>6. Home Page Wireframes</h2>
+            <p>Black-and-white structural sketches illustrating the responsive home page layout for small mobile
+                viewports and large desktop/tablet viewports.</p>
+
+            <div class="wireframe-grid">
+                <figure class="wireframe-box">
+                    <img src="images/wireframe-mobile.webp"
+                        alt="Black and white mobile viewport wireframe sketch for AfroDrip home page" width="320"
+                        height="540">
+                    <figcaption>Small Viewport Wireframe (Mobile: 320px &ndash; 640px)</figcaption>
+                </figure>
+
+                <figure class="wireframe-box">
+                    <img src="images/wireframe-desktop.webp"
+                        alt="Black and white desktop viewport wireframe sketch for AfroDrip home page" width="640"
+                        height="440">
+                    <figcaption>Large Viewport Wireframe (Desktop / Tablet: 768px+)</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="plan-container">
+            <p>&copy; 2026 AfroDrip &bull; Website Site Plan by Esther Olukayode &bull; WDD 231</p>
+        </div>
+    </footer>
+</body>
+
+</html>

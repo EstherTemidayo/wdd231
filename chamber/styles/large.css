@@ -89,3 +89,79 @@
         grid-template-columns: 1.4fr 1fr;
     }
 }
+
+/* =========================================
+   DISCOVER PAGE: MEDIUM VIEW (641px - 1024px)
+   ========================================= */
+@media only screen and (min-width: 641px) {
+    .discover-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "area1 area2"
+            "area3 area4"
+            "area5 area6"
+            "area7 area8";
+    }
+
+    .discover-card {
+        grid-template-columns: 160px 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo desc"
+            "photo button";
+        column-gap: 1rem;
+    }
+
+    .discover-card figure {
+        aspect-ratio: 3 / 2;
+        align-self: start;
+    }
+}
+
+/* =========================================
+   DISCOVER PAGE: LARGE VIEW (1025px and above)
+   ========================================= */
+@media only screen and (min-width: 1025px) {
+    .discover-grid {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "area1 area1 area2 area3"
+            "area4 area5 area5 area6"
+            "area7 area7 area8 area8";
+        align-items: stretch;
+    }
+
+    .discover-card {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 200px auto 1fr auto;
+        grid-template-areas:
+            "title"
+            "photo"
+            "address"
+            "desc"
+            "button";
+        transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .discover-card figure {
+        aspect-ratio: auto;
+        height: 200px;
+        width: 100%;
+    }
+
+    .discover-card:hover {
+        box-shadow: 0 10px 24px var(--card-shadow-hover);
+        border-color: var(--amber-border);
+    }
+
+    .discover-card figure img {
+        transition: transform 0.35s ease, filter 0.35s ease;
+    }
+
+    .discover-card figure:hover img {
+        transform: scale(1.06);
+        filter: contrast(1.08) brightness(1.03);
+    }
+}

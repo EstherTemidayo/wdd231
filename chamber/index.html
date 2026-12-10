@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | Eko Trade Hub</title>
     <meta name="description"
-        content="Eko Trade Hub connects Lagos manufacturers, retailers, and commercial service providers with trade opportunities, events, and verified biz networks.">
+        content="Eko Trade Hub connects Lagos manufacturers, retailers, and general service providers with trade opportunities and events.">
     <meta name="author" content="Esther Olukayode">
     <link rel="icon" href="favicon.ico">
     <meta property="og:title" content="Eko Trade Hub - Lagos Chamber of Commerce">
     <meta property="og:description"
-        content="Discover trusted Lagos bottled water producers, fashion retailers, supermarkets, and logistics partners.">
+        content="Supporting local businesses, manufacturers, and service providers in Lagos.">
 
     <meta property="og:image" content="https://esthertemidayo.github.io/wdd231/images/temi.webp">
     <meta property="og:url" content="https://esthertemidayo.github.io/wdd231/">
@@ -30,8 +30,7 @@
     <header>
         <div class="header-inner">
             <a href="index.html" class="brand" aria-label="Eko Trade Hub Home">
-                <img src="images/ekohub.webp" alt="Eko Trade Hub - Lagos Commerce" class="brand-logo" width="210"
-                    height="58">
+                <img src="images/ekohub.webp" alt="Eko Trade Hub Logo" class="brand-logo" width="210" height="58">
             </a>
             <button id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -52,83 +51,81 @@
         </div>
     </header>
     <main>
-        <!-- HERO SECTION (Scalable <img> with Overlay CTA) -->
+        <!-- HERO SECTION -->
         <section class="home-hero">
-            <img src="images/lagos.webp" alt="Commercial skyline and trade activity in Lagos, Nigeria"
-                class="hero-banner-img" width="1360" height="480">
+            <img src="images/lagos.webp" alt="Commercial district in Lagos, Nigeria" class="hero-banner-img"
+                width="1360" height="480">
 
             <div class="hero-overlay">
-                <span class="eyebrow">Lagos Chamber of Commerce</span>
-                <h1>Connecting Stronger Commerce Across Eko City</h1>
+                <h1>Supporting Local Business Across Lagos</h1>
                 <p class="hero-subtitle">Connecting verified Lagos manufacturers, wholesalers, everyday retailers, and
                     reliable service providers across Lagos State.</p>
                 <div class="hero-actions">
                     <a href="join.html" class="cta-main">Join the Chamber</a>
-                    <a href="directory.html" class="cta-outline">Explore Directory ↗</a>
+                    <a href="directory.html" class="cta-outline">Browse Directory ↗</a>
                 </div>
             </div>
         </section>
-        <section class="home-bento" aria-label="Chamber Events and Lagos Weather">
+        <section class="home-bento" aria-label="Upcoming Events and Local Weather">
             <article class="bento-card events-card">
                 <div class="card-header">
-                    <span class="eyebrow">Upcoming Events</span>
-                    <h2>Trade &amp; Networking Calendar</h2>
+                    <span class="eyebrow">Calendar</span>
+                    <h2>Upcoming Events</h2>
                 </div>
                 <ul class="event-list">
                     <li>
-                        <span class="event-date">NOV 28</span>
+                        <span class="event-date">JAN 18</span>
                         <div>
-                            <h3>Isolo &amp; Ikeja Manufacturing Summit</h3>
-                            <p>Industrial Estate Conference Hall, Ikeja • 10:00 AM WAT</p>
+                            <h3>Ikeja Small Business Forum</h3>
+                            <p>Alausa Community Hall, Ikeja &bull; 10:00 AM</p>
                         </div>
                     </li>
                     <li>
-                        <span class="event-date">DEC 05</span>
+                        <span class="event-date">FEB 04</span>
                         <div>
-                            <h3>Lagos FMCG Supply Chain Meetup</h3>
-                            <p>Eko Hotel &amp; Suites, Victoria Island • 2:00 PM WAT</p>
+                            <h3>Lagos Retail &amp; Supply Meetup</h3>
+                            <p>Victoria Island Civic Center &bull; 2:00 PM</p>
                         </div>
                     </li>
                     <li>
-                        <span class="event-date">DEC 12</span>
+                        <span class="event-date">FEB 19</span>
                         <div>
-                            <h3>SME Export &amp; Customs Workshop</h3>
-                            <p>Eko Trade Hub Secretariat, Ajao Estate • 11:00 AM WAT</p>
+                            <h3>Local Packaging &amp; Trade Workshop</h3>
+                            <p>Chamber Office, Ajao Estate &bull; 11:00 AM</p>
                         </div>
                     </li>
                 </ul>
             </article>
+
             <div class="weather-stack">
                 <article class="bento-card weather-card">
                     <div class="card-header">
-                        <span class="eyebrow">Live Conditions</span>
-                        <h2>Lagos, Nigeria Weather</h2>
+                        <span class="eyebrow">Weather</span>
+                        <h2>Lagos Forecast</h2>
                     </div>
                     <div id="current-weather" class="weather-now">
-                        <p class="loading-text">Loading Lagos weather...</p>
+                        <p class="loading-text">Loading weather...</p>
                     </div>
                 </article>
+
                 <article class="bento-card forecast-card">
-                    <h3>3-Day Trade Forecast</h3>
-                    <div id="weather-forecast" class="forecast-grid">
-                        <!-- Populated by home.js -->
-                    </div>
+                    <h3>3-Day Outlook</h3>
+                    <div id="weather-forecast" class="forecast-grid"></div>
                 </article>
             </div>
         </section>
+
         <section class="spotlights-section">
             <div class="section-heading">
                 <div>
-                    <span class="eyebrow">Featured Partners</span>
-                    <h2>Verified Member Spotlights</h2>
+                    <span class="eyebrow">Members</span>
+                    <h2>Featured Local Businesses</h2>
                 </div>
-                <a href="directory.html" class="text-link">View All Members ↗</a>
+                <a href="directory.html" class="text-link">See Full Directory</a>
             </div>
-            <div id="spotlight-container" class="spotlight-grid">
-            </div>
+            <div id="spotlight-container" class="spotlight-grid"></div>
         </section>
     </main>
-
     <footer>
         <div class="footer-grid">
             <div class="footer-contact">

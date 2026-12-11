@@ -1,7 +1,7 @@
 [
     {
         "id": "af-01",
-        "brand": "Oluwa Adire Studio",
+        "brand": "AdireMe Styles",
         "department": "Clothes & Native Wear",
         "signaturePiece": "Hand-Dyed Indigo Kaftan Set",
         "priceRange": "₦25,000 – ₦65,000",
@@ -11,7 +11,7 @@
     },
     {
         "id": "af-02",
-        "brand": "Eko Bespoke Tailors",
+        "brand": "Tiwantiwa Gents Bespoke",
         "department": "Clothes & Native Wear",
         "signaturePiece": "Three-Piece Senator & Agbada Suit",
         "priceRange": "₦45,000 – ₦120,000",
@@ -21,12 +21,12 @@
     },
     {
         "id": "af-03",
-        "brand": "Iya Oba Aso-Oke Looms",
-        "department": "Fabrics & Aso-Oke",
-        "signaturePiece": "Hand-Woven Metallic Bridal Aso-Oke Bundle",
-        "priceRange": "₦30,000 – ₦95,000",
+        "brand": "Iya Oba Aso-Oke",
+        "department": "Clothes & Native Wear",
+        "signaturePiece": "Hand-Woven Metallic Aso-Oke Iro & Buba Set",
+        "priceRange": "₦35,000 – ₦95,000",
         "location": "Iseyin / Balogun Market, Lagos Island",
-        "orderDetails": "Sold in full gele, ipele, and agbada sets; bulk aso-ebi discounts available.",
+        "orderDetails": "Custom-tailored or ready-to-wear Aso-Oke outfits; bulk aso-ebi discounts available.",
         "image": "asooke.webp"
     },
     {
@@ -43,7 +43,7 @@
         "id": "af-05",
         "brand": "Yaba Craft Bags & Purses",
         "department": "Bags & Purses",
-        "signaturePiece": "Hand-Beaded Top-Handle Purse",
+        "signaturePiece": "Hand-Beaded Purse",
         "priceRange": "₦18,000 – ₦48,000",
         "location": "Herbert Macaulay Way, Yaba, Lagos",
         "orderDetails": "In-stock bags dispatch next day; custom color combinations take 3 days.",
@@ -51,13 +51,13 @@
     },
     {
         "id": "af-06",
-        "brand": "Benin Royal Coral & Beads",
-        "department": "Beadwork & Jewelry",
-        "signaturePiece": "Layered Coral & Beaded Bridal Set",
-        "priceRange": "₦15,000 – ₦85,000",
-        "location": "Adeola Odeku, Victoria Island, Lagos",
-        "orderDetails": "Includes necklace, matching bracelet, and earrings; custom strand lengths available.",
-        "image": "beaded-bag.webp"
+        "brand": "Onitsha Bead Clutches",
+        "department": "Bags & Purses",
+        "signaturePiece": "Crystal & Pearl Beaded Evening Clutch",
+        "priceRange": "₦20,000 – ₦55,000",
+        "location": "Admiralty Way, Lekki Phase 1, Lagos",
+        "orderDetails": "Fits large smartphones; includes detachable gold chain strap and dust bag.",
+        "image": "bead.webp"
     },
     {
         "id": "af-07",
@@ -81,82 +81,12 @@
     },
     {
         "id": "af-09",
-        "brand": "Lagos Island Slipper Co.",
-        "department": "Shoes & Footwear",
-        "signaturePiece": "Woven Leather Palm Sandals & Mules",
-        "priceRange": "₦16,000 – ₦38,000",
-        "location": "Awolowo Road, Ikoyi, Lagos",
-        "orderDetails": "Orthopedic cushioned soles; same-day dispatch within Lagos Island and Lekki.",
-        "image": "footwear.webp"
-    },
-    {
-        "id": "af-10",
-        "brand": "Onitsha Trunk & Clutch",
-        "department": "Bags & Purses",
-        "signaturePiece": "Hand-Beaded Evening Box Clutch",
-        "priceRange": "₦24,000 – ₦60,000",
-        "location": "Admiralty Way, Lekki Phase 1, Lagos",
-        "orderDetails": "Fits large smartphones; detachable brass chain strap included.",
-        "image": "beaded-bag.webp"
-    },
-    {
-        "id": "af-11",
-        "brand": "Oshogbo Brass & Cowrie",
+        "brand": "Benin Royal Coral & Beads",
         "department": "Beadwork & Jewelry",
-        "signaturePiece": "Hand-Strung Cowrie & Bead Statement Set",
-        "priceRange": "₦8,500 – ₦35,000",
-        "location": "21 Road, Festac Town, Lagos",
-        "orderDetails": "Tarnish-resistant clasp finish; ships in gift-ready linen pouches.",
-        "image": "beaded-bag.webp"
-    },
-    {
-        "id": "af-12",
-        "brand": "Naija Street Drip Co.",
-        "department": "Clothes & Native Wear",
-        "signaturePiece": "Tailored Two-Piece Native Streetwear Set",
-        "priceRange": "₦20,000 – ₦52,000",
-        "location": "Ogudu GRA, Lagos",
-        "orderDetails": "Unisex cuts; exchange allowed within 7 days for unworn sizes.",
-        "image": "male-native.webp"
-    },
-    {
-        "id": "af-13",
-        "brand": "Ibadan Velvet & Lace Hub",
-        "department": "Fabrics & Aso-Oke",
-        "signaturePiece": "5-Yard Hand-Loomed Aso-Oke & Lace Bundle",
-        "priceRange": "₦28,000 – ₦110,000",
-        "location": "Idumota Market, Lagos Island",
-        "orderDetails": "Wholesale and single-bundle orders; video call fabric inspection available.",
-        "image": "asooke.webp"
-    },
-    {
-        "id": "af-14",
-        "brand": "Crown & Cap Artisans",
-        "department": "Statement Pieces & Headgear",
-        "signaturePiece": "Hand-Embroidered Abeti-Aja Cap & Headwrap",
-        "priceRange": "₦10,000 – ₦32,000",
-        "location": "Ikorodu Road, Maryland, Lagos",
-        "orderDetails": "Custom color matching to your outfit fabric; 3–4 days production time.",
-        "image": "headgear.webp"
-    },
-    {
-        "id": "af-15",
-        "brand": "Calabar Raffia & Beads",
-        "department": "Bags & Purses",
-        "signaturePiece": "Artisan Beaded & Woven Shoulder Bag",
-        "priceRange": "₦19,000 – ₦45,000",
-        "location": "Ajah, Lekki-Epe Expressway, Lagos",
-        "orderDetails": "Lined interior with zip pocket; durable enough for daily errands.",
-        "image": "beaded-bag.webp"
-    },
-    {
-        "id": "af-16",
-        "brand": "Okrika Custom Kicks",
-        "department": "Shoes & Footwear",
-        "signaturePiece": "Handcrafted Leather Sneakers & Loafers",
-        "priceRange": "₦26,000 – ₦62,000",
-        "location": "Gbagada Phase 2, Lagos",
-        "orderDetails": "Stitched rubber cupsoles; made to order in 5 business days.",
-        "image": "footwear.webp"
+        "signaturePiece": "Layered Coral & Beaded Bridal Set",
+        "priceRange": "₦15,000 – ₦85,000",
+        "location": "Adeola Odeku, Victoria Island, Lagos",
+        "orderDetails": "Includes necklace, matching bracelet, and earrings; custom strand lengths available.",
+        "image": "bead.webp"
     }
 ]
